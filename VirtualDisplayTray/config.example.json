@@ -1,0 +1,11 @@
+{
+  "VirtualDisplayNameMatch": "Virtual Display",
+  "PnpInstanceId": "",
+  "DisableDeviceWhenStopped": true,
+  "Width": 1920,
+  "Height": 1080,
+  "RefreshRate": 60,
+  "SteamPath": "C:\\Program Files (x86)\\Steam\\steam.exe",
+  "LaunchSteamOnStart": false,
+  "LaunchBigPicture": true
+}
